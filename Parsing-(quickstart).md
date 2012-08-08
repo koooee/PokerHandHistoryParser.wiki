@@ -32,7 +32,6 @@ This quickstart was designed to get you up parsing poker hand-histories quickly.
                 Console.WriteLine("Parsing Error: {0}", ex.Message); // Example logging.
                 return null;
             }
-
         }
     }
 ```
