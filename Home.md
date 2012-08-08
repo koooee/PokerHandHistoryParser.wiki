@@ -1,1 +1,4 @@
-Welcome to the PokerHandHistoryParser wiki!
+# Documentation
+### Introduction
+* **Quickstart (Samples)**
+    * [[Parsing Hands|Parsing (Quickstart)]]
