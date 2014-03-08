@@ -35,3 +35,21 @@ This quickstart was designed to get you up parsing poker hand-histories quickly.
         }
     }
 ```
+
+## What's Parsed?
+
+All HandHistory objects are inherited from the HandHistorySummary object. The parsed information contains:
+* Date hand played
+* Hand Id
+* Game description (site, limit, table size, game type, game variant, etc.)
+* A list of players (screen name, starting stack, seat number, known hole cards, etc)
+* A list of all the actions in the hand
+* Rake and pot-size
+* The community cards
+* Dealer button
+* Full hand-history text
+
+For more information please take a look at the HandHistorySummary, HandHistory,  objects:
+* [HandHistorySummary.cs](https://github.com/KBelbina/PokerHandHistoryParser/blob/master/HandHistories.Objects/Hand/HandHistorySummary.cs)
+* [HandHistory](https://github.com/KBelbina/PokerHandHistoryParser/blob/master/HandHistories.Objects/Hand/HandHistory.cs)
+* [GameDescriptor](https://github.com/KBelbina/PokerHandHistoryParser/blob/master/HandHistories.Objects/GameDescription/GameDescriptor.cs)
