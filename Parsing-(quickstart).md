@@ -51,5 +51,5 @@ All HandHistory objects are inherited from the HandHistorySummary object. The pa
 
 For more information please take a look at the HandHistorySummary, HandHistory,  objects:
 * [HandHistorySummary.cs](https://github.com/KBelbina/PokerHandHistoryParser/blob/master/HandHistories.Objects/Hand/HandHistorySummary.cs)
-* [HandHistory](https://github.com/KBelbina/PokerHandHistoryParser/blob/master/HandHistories.Objects/Hand/HandHistory.cs)
-* [GameDescriptor](https://github.com/KBelbina/PokerHandHistoryParser/blob/master/HandHistories.Objects/GameDescription/GameDescriptor.cs)
+* [HandHistory.cs](https://github.com/KBelbina/PokerHandHistoryParser/blob/master/HandHistories.Objects/Hand/HandHistory.cs)
+* [GameDescriptor.cs](https://github.com/KBelbina/PokerHandHistoryParser/blob/master/HandHistories.Objects/GameDescription/GameDescriptor.cs)
